@@ -1,26 +1,48 @@
 @import "tailwindcss";
-
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+.profile-stats {
+  display: flex;
+  gap: 20px;
+  padding: 0 16px;
+  font-size: 14px;
+  color: var(--color-text-dim);
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+.profile-stats strong {
+  color: var(--color-text);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+
+.empty-state {
+  padding: 60px 24px;
+  text-align: center;
+  color: var(--color-text-dim);
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+.loading {
+  padding: 40px;
+  text-align: center;
+  color: var(--color-text-dim);
+}
+
+.page-error {
+  padding: 40px;
+  text-align: center;
+  color: var(--color-danger);
+}
+
+.right-col .widget {
+  background: #f7f9f9;
+  border-radius: var(--radius-md);
+  padding: 16px;
+}
+
+.right-col .widget h3 {
+  margin: 0 0 8px;
+  font-size: 19px;
+}
+
+.right-col .widget p {
+  margin: 0;
+  color: var(--color-text-dim);
+  font-size: 14px;
 }
