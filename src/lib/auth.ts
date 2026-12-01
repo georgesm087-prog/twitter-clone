@@ -27,7 +27,7 @@ export function verifyToken(token: string): TokenPayload | null {
   }
 }
  
-// cookies() is async as of Next.js 15+ — every caller must await these.
+
 export async function setSessionCookie(token: string): Promise<void> {
   const cookieStore = await cookies();
   cookieStore.set(COOKIE_NAME, token, {

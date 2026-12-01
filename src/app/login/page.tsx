@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, FormEvent } from "react";
+import { useState , FormEvent} from "react";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
 
@@ -10,11 +10,11 @@ export default function LoginPage() {
   const [password, setPassword] = useState("");
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(false);
-
-  async function handleSubmit(e: FormEvent) {
+ async function handleSubmit(e: FormEvent) {
     e.preventDefault();
     setError("");
     setLoading(true);
+ 
 
     try {
       const res = await fetch("/api/auth/login", {
@@ -82,7 +82,7 @@ export default function LoginPage() {
               disabled={loading}
               className="w-full bg-white hover:bg-gray-200 text-black font-bold py-3.5 rounded-full transition disabled:opacity-50 mt-2"
             >
-              {loading ? "Signing in..." : "Sign in"}
+              Sign in
             </button>
           </form>
 

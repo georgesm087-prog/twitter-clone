@@ -51,7 +51,7 @@ export default function PostCard({ post, currentUser }: { post: any; currentUser
           </div>
           <p className="mt-1 text-gray-800">{post.content}</p>
 
-          {/* Actions */}
+         
           <div className="flex gap-6 mt-3 text-gray-500 text-sm">
             <button
               onClick={() => setShowComments(!showComments)}
